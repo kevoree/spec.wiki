@@ -1,7 +1,9 @@
 # Definition of a param field
-A param field is a which accept the injection of a model defined value during deploy unit instanciation time.
-
-It could defined a default value, if this value is required and a set of data constraints.
+A param field is the representation of a TypeDefinition Dictionary Attribute.
+A param can define:
+ * a default value
+ * its requireness
+ * data constraints
 
 # Definition by annotations
 **Param** : The field is a component's parameter.
