@@ -1,6 +1,6 @@
 # Definition of a param field
-A param field is the representation of a TypeDefinition Dictionary Attribute.
-A param can define:
+A param field is the representation of a TypeDefinition Dictionary Attribute.  
+It can define:
  * a default value
  * its requireness
  * data constraints
@@ -8,7 +8,6 @@ A param can define:
 # Definition by annotations
 **@Param** : the field must be considered as a Dictionary Attribute
 
-> This is the only "mandatory" annotation
 
 
 # Constraints Definition
