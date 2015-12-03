@@ -1,5 +1,5 @@
 ## Getting Started
-* TypeDefinition
-* Instances
-* Params
-* Lifecycle
+* [[TypeDefinitions|TypeDefinition]]
+* [[Instances|Instances]]
+* [[Params|Params]]
+* [[LifeCycle|LifeCycle]]
