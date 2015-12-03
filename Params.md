@@ -6,9 +6,9 @@ A param can define:
  * data constraints
 
 # Definition by annotations
-**Param** : The field is a component's parameter.
+**@Param** : the field must be considered as a Dictionary Attribute
 
-Shoud be enougth to define that presence of a parameter.
+> This is the only "mandatory" annotation
 
 
 # Constraints Definition
