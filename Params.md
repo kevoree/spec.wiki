@@ -13,6 +13,16 @@ It can define:
  * Pattern (string)
  * ...
 
+## Graphical advises
+The model conceptor can improve the readability and ergonomy of the editor by specifying graphical advises to the editor in the model.
+
+For example : 
+  * TextLines(nbr=N)
+  * HighlightedTextEditor (kevscript,java,javascript,groovy...).
+  * RichTextEditor (http://quilljs.com/)
+  * ...
+
+
 ## Definition by annotations
 **@Param** : the field must be considered as a Dictionary Attribute
 
