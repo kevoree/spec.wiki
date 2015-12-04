@@ -5,6 +5,14 @@ It can define:
  * its requireness
  * data constraints
 
+
+## Constraints : 
+ * Required (any type)
+ * Min (numerical types)
+ * Max (numerical types)
+ * Pattern (string)
+ * ...
+
 ## Definition by annotations
 **@Param** : the field must be considered as a Dictionary Attribute
 
