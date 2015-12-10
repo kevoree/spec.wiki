@@ -1,0 +1,1 @@
+Should we allow a [node] (Node) to be connected to several groups? 
