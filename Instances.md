@@ -1,6 +1,6 @@
 [Component](Component)
 
-[Chanel ](Chanel )
+[Channel ](Channel )
 
 [Node](Node)
 
